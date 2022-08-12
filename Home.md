@@ -78,7 +78,7 @@ Antes de começar, você vai precisar ter instalado em sua máquina as seguintes
 Este projeto foi desenvolvido de forma didática durante o curso de desenvolvimento Web Full Stack do programa TRANSFORME-SE oferecido pela Digital House em parceria com a Serasa Experian, pelo grupo BUMBLEBEES das alunas: 
 
 * Tauane Bezerra (https://github.com/tauanebezerra)
-* Jessica Mota (https://github.com/larissaloureiro/pi_adocao_pet/commits?author=JessicaMotaa)
+* Jessica Mota (https://github.com/JessicaMotaa)
 * Larissa Loureiro (https://github.com/larissaloureiro)
 * Deise Alves (https://github.com/deisealves)
 * Karina Campello (https://github.com/karinamcampello)
