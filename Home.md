@@ -62,6 +62,28 @@ As seguintes ferramentas foram usadas na construção do projeto:
 
 
 
+# 🚀 Como executar o projeto
+
+Podemos considerar este projeto como sendo divido em duas partes:
+
+* Back End
+* Front End 
 
 
+# Pré-requisitos
+Antes de começar, você vai precisar ter instalado em sua máquina as seguintes ferramentas: [Git](https://git-scm.com/), a IDE [Eclipse](https://www.eclipse.org/downloads/) e o [VSCode](https://code.visualstudio.com/)
 
+# 📝 Licença
+
+Este projeto foi desenvolvido de forma didática pelo grupo BUMBLEBEES das alunas: 
+
+* Tauane Bezerra (https://github.com/tauanebezerra)
+* Jessica Mota (https://github.com/larissaloureiro/pi_adocao_pet/commits?author=JessicaMotaa)
+* Larissa Loureiro (https://github.com/larissaloureiro)
+* Deise Alves (https://github.com/deisealves)
+* Karina Campello (https://github.com/karinamcampello)
+* Ariadne Rodrigues (https://github.com/AriRVasc)
+
+, durante o curso de desenvolvimento Web Full Stack do programa TRANSFORME-SE oferecido pela Digital House em parceria com a Serasa Experian.
+
+![Banner de Formatura Fachada Rústico Artesanal Azul Dourado](https://user-images.githubusercontent.com/102121435/184271327-e7445e1a-f675-46f4-92ba-a19dab665fd4.png)
