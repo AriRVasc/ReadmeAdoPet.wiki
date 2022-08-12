@@ -46,8 +46,19 @@ https://www.figma.com/proto/B2P8qH58kZD0rL4dhvwGUY/Pi_Adocao_Pet?node-id=4%3A3&s
 
 
 
+# 🛠 Tecnologias
 
+As seguintes ferramentas foram usadas na construção do projeto:
 
+* [Java](https://www.java.com/pt-BR/)
+
+* [Spring](https://spring.io/)
+
+* [Angular](https://angular.io/)
+
+* [Postman](https://www.postman.com/)
+
+* [MySQL Workbench](https://www.mysql.com/products/workbench/)
 
 
 
