@@ -81,11 +81,11 @@ Antes de começar, você vai precisar ter instalado em sua máquina as seguintes
 
 Este projeto foi desenvolvido de forma didática durante o curso de desenvolvimento Web Full Stack do programa TRANSFORME-SE oferecido pela Digital House em parceria com a Serasa Experian, pelo grupo BUMBLEBEES das alunas: 
 
-* Tauane Bezerra [GitHub](https://github.com/tauanebezerra)
-* Jessica Mota [GitHub](https://github.com/JessicaMotaa)
-* Larissa Loureiro [GitHub](https://github.com/larissaloureiro)
-* Deise Alves [GitHub](https://github.com/deisealves)
-* Karina Campello [GitHub](https://github.com/karinamcampello)
-* Ariadne Rodrigues [GitHub](https://github.com/AriRVasc)
+* Tauane Bezerra [[GitHub](https://github.com/tauanebezerra)]
+* Jessica Mota [[GitHub](https://github.com/JessicaMotaa)]
+* Larissa Loureiro [[GitHub](https://github.com/larissaloureiro)]
+* Deise Alves [[GitHub](https://github.com/deisealves)]
+* Karina Campello [[GitHub](https://github.com/karinamcampello)]
+* Ariadne Rodrigues [[GitHub](https://github.com/AriRVasc)]
 
 ![Banner de Formatura Fachada Rústico Artesanal Azul Dourado](https://user-images.githubusercontent.com/102121435/184271327-e7445e1a-f675-46f4-92ba-a19dab665fd4.png)
