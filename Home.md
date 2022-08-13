@@ -24,6 +24,10 @@ Além disso, poderão consultar na plataforma:
 * Perguntas Frequentes para a ONG
 
 
+# 📈 Diagramas de Classes e do Banco de Dados
+
+![Projeto Integrador Serasa (2)](https://user-images.githubusercontent.com/102121435/184498688-74d5df7a-b106-4e84-b65c-1f275a1d410c.jpg)
+![Projeto Integrador Serasa (5)](https://user-images.githubusercontent.com/102121435/184498695-b472f84d-0051-446b-804c-a72dd8ffbfb5.jpg)
 
 
 # 🎨 Layout
@@ -73,7 +77,7 @@ Podemos considerar este projeto como sendo divido em duas partes:
 # Pré-requisitos
 Antes de começar, você vai precisar ter instalado em sua máquina as seguintes ferramentas: [Git](https://git-scm.com/), a IDE [Eclipse](https://www.eclipse.org/downloads/) e o [VSCode](https://code.visualstudio.com/)
 
-# 📝 Licença
+# 📝 Autoria
 
 Este projeto foi desenvolvido de forma didática durante o curso de desenvolvimento Web Full Stack do programa TRANSFORME-SE oferecido pela Digital House em parceria com a Serasa Experian, pelo grupo BUMBLEBEES das alunas: 
 
