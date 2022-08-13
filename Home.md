@@ -70,8 +70,8 @@ As seguintes ferramentas foram usadas na construção do projeto:
 
 Podemos considerar este projeto como sendo divido em duas partes:
 
-* Back End
-* Front End 
+* [Back End] (https://github.com/larissaloureiro/pi_adocao_pet_back)
+* [Front End] (https://github.com/larissaloureiro/pi_adocao_pet_front) 
 
 
 # Pré-requisitos
